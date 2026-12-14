@@ -247,7 +247,7 @@ The following instructions assume a Linux or WSL environment.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Abbie66/house_price_ml_pipeline.git
 cd house-price-ml-pipeline
 ```
 
