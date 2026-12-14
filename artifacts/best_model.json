@@ -1,0 +1,10 @@
+{
+    "experiment_name": "House Price Prediction",
+    "best_run_id": "bed54aa93b3b46989c4b969657d8d427",
+    "model_uri": "runs:/bed54aa93b3b46989c4b969657d8d427/model",
+    "selection_metric": "RMSE",
+    "best_rmse": 5.57643392032969,
+    "mae": 3.836701755306277,
+    "r2": 0.8146360120138952,
+    "model_path": "/home/student/projects/house-price-ml-pipeline/artifacts/best_model.joblib"
+}

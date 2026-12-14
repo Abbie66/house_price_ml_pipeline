@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+airflow-venv/
+venv/
+
+# MLflow tracking database and runs
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
+
+# Airflow generated files
+logs/
+airflow/logs/
+airflow-standalone.db
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Operating system
+.DS_Store
+Thumbs.db
